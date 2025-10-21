@@ -1,0 +1,111 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+}
+/* style pour le menu de navigation*/
+nav ul{
+    display: flex;
+    justify-content: end;
+    padding: 20px;
+}
+nav ul li{
+    list-style: none;
+    margin-left: 10px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: black;
+
+}
+nav ul li a:hover{
+    text-decoration:underline;
+    font-weight: bold;
+
+}
+/* logo style*/
+img{
+    position: absolute;
+    height: 50px;
+    width: 50px;
+    object-fit: cover;
+    margin-left: 10px;
+}
+/*  style le background apres le menu*/
+.div1{
+    height: 400px;
+    margin: 3px;
+    border: 2px solid white;
+    justify-items: center;
+    
+    background-color: rgb(224, 171, 102);
+}
+.h2{
+    font-size: 90px;
+    margin: 110px;
+    font-style: italic;
+    font-weight: 300;
+    
+}
+/* style pour les paragraphes*/
+p{
+    text-align: justify;
+    margin: 10px;
+}
+/* style les h1*/
+h1{
+    margin: 10px;
+    text-align: center;
+    font-family:  sans-serif;
+}
+/* style pour les services*/
+.div2{
+    margin: 10px;
+    display: flex;
+}
+.div3{
+    margin-left: 5px;
+    width: 33.3%;
+    padding: 10px;
+    border: 2px solid rgb(223, 210, 210);
+    border-radius: 5px;
+    justify-items: center;
+    background-color: rgba(127, 133, 138, 0.1);
+    height: 150px;
+}
+.img{
+    height: 50px;
+    width: 50px;
+    object-fit: cover;
+    position: relative;
+    margin-left: 170px;
+}
+/* style pour le titre de la partie contacts*/
+.section2{
+   background-color: rgb(160, 166, 172);
+   border-radius: 5px;
+   margin: 10px;
+}
+/* style pour le titre de la partie contacts, formulaires*/
+form{
+    padding: 10px;
+    text-align: center;
+}
+input{
+    border-radius: 5px;
+    background-color: transparent;
+    padding: 10px;
+    border: 2px solid black;
+}
+.input1{
+    border-radius: 5px;
+    background-color: blue;
+    padding: 10px;
+    border: 2px solid black;
+}
+/* style pour le pieds de page*/
+.footer{
+    justify-items: center;
+    padding: 40px;
+    font-weight: bold;
+    background-color: antiquewhite;
+}
